@@ -1,0 +1,21 @@
+{
+  "name": "at-notes",
+  "version": "1.0.0",
+  "description": "Type @ to link or create notes, with per-directory templates and natural-language date links.",
+  "private": true,
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production"
+  },
+  "dependencies": {
+    "obsidian-daily-notes-interface": "0.9.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.2",
+    "obsidian": "latest",
+    "tslib": "^2.6.2",
+    "typescript": "^5.4.5"
+  }
+}

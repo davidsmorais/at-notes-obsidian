@@ -1,0 +1,10 @@
+node_modules/
+
+# Per-vault user config, not part of the plugin
+data.json
+
+# Local debug / test artifacts
+dbg.json
+debug-*.json
+*.png
+at-notes-scratch.md
