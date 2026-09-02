@@ -1,9 +1,10 @@
 {
-  "id": "at-notes",
-  "name": "At Notes",
-  "version": "1.0.0",
-  "minAppVersion": "1.5.0",
-  "description": "Type @ to link or create notes. Folder-scoped suggestions, per-directory templates on create, and natural-language links to daily/weekly notes.",
-  "author": "David Morais",
-  "isDesktopOnly": false
+	"id": "at-notes",
+	"name": "At Notes",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Type @ to link or create notes. Folder-scoped suggestions, per-directory templates on create, and natural-language links to daily/weekly notes.",
+	"author": "David Morais",
+	"authorUrl": "https://github.com/davidsmorais",
+	"isDesktopOnly": false
 }
