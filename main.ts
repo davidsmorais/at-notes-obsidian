@@ -699,7 +699,10 @@ class AtSuggest extends EditorSuggest<AtSuggestion> {
 			setIcon(el, fallback);
 		}
 		const color = ii?.color ? iconicColor(ii.color) : null;
-		if (color) el.style.color = color;
+		if (color) {
+			el.style.setProperty("--at-notes-icon-color", color);
+			el.addClass("at-notes-colored");
+		}
 	}
 
 	private makeLink(path: string, basename: string): string {

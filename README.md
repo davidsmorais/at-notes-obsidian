@@ -3,6 +3,12 @@
 Type `@` in the editor to link or create notes — a mashup of QuickAdd (folder → template on
 create) and Natural Language Dates (link today/this week).
 
+## Install
+
+**From the community directory** (once listed): Settings → Community plugins → Browse → search "At Notes".
+
+**Manually:** download `main.js`, `manifest.json` and `styles.css` from the [latest release](../../releases/latest) into `<your vault>/.obsidian/plugins/at-notes/`, then turn the plugin on under Settings → Community plugins.
+
 ## Behaviour
 
 | You type | What happens |
@@ -65,3 +71,18 @@ in both At Notes and Templater's *folder templates* — you'll get the template 
 npm install
 npm run build   # or: npm run dev  (watch)
 ```
+
+## Releasing
+
+Bump `version` in `manifest.json`, add it to `versions.json`, commit, then push a tag with the same version (no `v`):
+
+```bash
+git tag -a 1.0.1 -m "1.0.1"
+git push origin 1.0.1
+```
+
+GitHub Actions builds the plugin and creates a draft release with `main.js`, `manifest.json` and `styles.css`. Add notes and publish it.
+
+## License
+
+[MIT](LICENSE)

@@ -91,3 +91,10 @@
 .at-notes-mapping-input {
 	width: 100%;
 }
+
+/* Iconic colors, set per element through a CSS variable */
+.at-notes-icon.at-notes-colored,
+.at-notes-aside-icon.at-notes-colored,
+.at-notes-colored {
+	color: var(--at-notes-icon-color);
+}
