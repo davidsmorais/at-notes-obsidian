@@ -63,8 +63,6 @@ export class AtNotesSettingTab extends PluginSettingTab {
 			});
 		}
 
-		new Setting(containerEl).setName("General").setHeading();
-
 		new Setting(containerEl)
 			.setName("Trigger symbol")
 			.setDesc("Character that opens the note suggester. Default: @")
